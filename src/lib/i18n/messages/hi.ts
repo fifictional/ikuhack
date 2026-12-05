@@ -30,6 +30,10 @@ export const hi: Messages = {
   "login.password": "पासवर्ड",
   "login.passwordPlaceholder": "आपका पासवर्ड",
   "login.submit": "साइन इन करें",
+  "login.demoIntro": "बस देख रहे हैं? बिना साइन-अप के डेमो देखें।",
+  "login.tryTenant": "किरायेदार के रूप में देखें",
+  "login.tryLandlord": "मकान मालिक के रूप में देखें",
+  "login.orSignIn": "या साइन इन करें",
   "common.loading": "लोड हो रहा है…",
 
   "tenantHome.title": "आपकी मरम्मतें",

@@ -30,6 +30,10 @@ export const ru: Messages = {
   "login.password": "Пароль",
   "login.passwordPlaceholder": "Ваш пароль",
   "login.submit": "Войти",
+  "login.demoIntro": "Просто смотрите? Откройте демо без регистрации.",
+  "login.tryTenant": "Войти как арендатор",
+  "login.tryLandlord": "Войти как арендодатель",
+  "login.orSignIn": "или войдите",
   "common.loading": "Загрузка…",
 
   "tenantHome.title": "Ваши ремонты",

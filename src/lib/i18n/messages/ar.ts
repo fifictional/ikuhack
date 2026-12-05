@@ -30,6 +30,10 @@ export const ar: Messages = {
   "login.password": "كلمة المرور",
   "login.passwordPlaceholder": "كلمة المرور",
   "login.submit": "تسجيل الدخول",
+  "login.demoIntro": "تتصفح فقط؟ جرّب العرض التجريبي دون تسجيل.",
+  "login.tryTenant": "استكشف كمستأجر",
+  "login.tryLandlord": "استكشف كمالك",
+  "login.orSignIn": "أو سجّل الدخول",
   "common.loading": "جارٍ التحميل…",
 
   "tenantHome.title": "إصلاحاتك",

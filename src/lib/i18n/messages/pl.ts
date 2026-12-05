@@ -30,6 +30,10 @@ export const pl: Messages = {
   "login.password": "Hasło",
   "login.passwordPlaceholder": "Twoje hasło",
   "login.submit": "Zaloguj się",
+  "login.demoIntro": "Tylko się rozglądasz? Wypróbuj demo bez rejestracji.",
+  "login.tryTenant": "Zobacz jako najemca",
+  "login.tryLandlord": "Zobacz jako wynajmujący",
+  "login.orSignIn": "lub zaloguj się",
   "common.loading": "Ładowanie…",
 
   "tenantHome.title": "Twoje naprawy",

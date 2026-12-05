@@ -30,6 +30,10 @@ export const tr: Messages = {
   "login.password": "Şifre",
   "login.passwordPlaceholder": "Şifreniz",
   "login.submit": "Giriş yap",
+  "login.demoIntro": "Sadece mi bakıyorsunuz? Demoyu kayıt olmadan keşfedin.",
+  "login.tryTenant": "Kiracı olarak keşfet",
+  "login.tryLandlord": "Ev sahibi olarak keşfet",
+  "login.orSignIn": "veya giriş yapın",
   "common.loading": "Yükleniyor…",
 
   "tenantHome.title": "Onarımlarınız",

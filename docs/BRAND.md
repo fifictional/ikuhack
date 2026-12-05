@@ -1,8 +1,3 @@
----
-name: docket-brand
-description: Docket's visual system: greyscale palette, type, logo and component styles. Use for ANY change to Docket's UI (pages, components, Tailwind classes, CSS, the PDF bundle, favicon, demo screenshots or pitch visuals), even a one-line style tweak, so everything stays consistent.
----
-
 # Docket brand (greyscale)
 
 Logo: `src/components/brand/Logo.tsx` (`<Logo />`, `<LogoMark />`); favicon `src/app/icon.svg`. The shape is a "D" with a house cut-out and a door, traced from `public/brand-reference.png`. That reference is the original colour version: **keep the shape, ignore its colours.**

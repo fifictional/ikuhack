@@ -8,7 +8,7 @@ import { verifyLeaf } from "@/lib/solana/anchor";
  * SHA-256 + Solana proof link, then the photos. Hand this to a solicitor,
  * the council or the Ombudsman.
  */
-// Greyscale theme (see .claude/skills/docket-brand/SKILL.md).
+// Greyscale theme (see docs/BRAND.md).
 const HEADING = rgb(0, 0, 0);
 const INK = rgb(0x1a / 255, 0x1a / 255, 0x1a / 255);
 

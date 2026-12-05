@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Docket theme: greyscale. Source of truth: .claude/skills/docket-brand/SKILL.md.
+ * Docket theme: greyscale. Source of truth: docs/BRAND.md.
  * Neutral greys, white and near-black only. The one exception is status colour on deadlines
  * (amber = due soon, red = legal deadline missed, green = met). Use these tokens (bg-primary,
  * text-ink, …), never raw hex or Tailwind's default palette.

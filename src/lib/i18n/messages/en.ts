@@ -35,6 +35,10 @@ export const en = {
   "login.password": "Password",
   "login.passwordPlaceholder": "Your password",
   "login.submit": "Sign in",
+  "login.demoIntro": "Just looking? Explore the demo, no sign-up needed.",
+  "login.tryTenant": "Explore as tenant",
+  "login.tryLandlord": "Explore as landlord",
+  "login.orSignIn": "or sign in",
   "common.loading": "Loading…",
 
   // My repairs

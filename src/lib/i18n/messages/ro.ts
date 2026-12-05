@@ -30,6 +30,10 @@ export const ro: Messages = {
   "login.password": "Parolă",
   "login.passwordPlaceholder": "Parola dvs.",
   "login.submit": "Conectare",
+  "login.demoIntro": "Doar vă uitați? Încercați demo-ul, fără înregistrare.",
+  "login.tryTenant": "Explorați ca chiriaș",
+  "login.tryLandlord": "Explorați ca proprietar",
+  "login.orSignIn": "sau conectați-vă",
   "common.loading": "Se încarcă…",
 
   "tenantHome.title": "Reparațiile dvs.",

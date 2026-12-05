@@ -45,6 +45,15 @@ async function SignInCard({ searchParams }: { searchParams: Promise<{ error?: st
           <T k="login.error" />
         </p>
       )}
+      {/* One-click entry for visitors (recruiters, judges) so nobody has to guess credentials. */}
+      <div className="space-y-3 rounded-xl border-2 border-primary bg-primary-tint p-4">
+        <p className="text-sm"><T k="login.demoIntro" /></p>
+        <div className="grid grid-cols-2 gap-2">
+          <DemoButton role="tenant" label={<T k="login.tryTenant" />} />
+          <DemoButton role="landlord" label={<T k="login.tryLandlord" />} />
+        </div>
+      </div>
+      <p className="text-center text-sm text-muted"><T k="login.orSignIn" /></p>
       <form action={signIn} className="space-y-4 rounded-xl border border-border bg-surface p-4">
         <fieldset className="space-y-2">
           <legend className="mb-2 text-sm font-medium"><T k="login.iAmA" /></legend>
@@ -86,6 +95,23 @@ async function SignInCard({ searchParams }: { searchParams: Promise<{ error?: st
       </form>
     </div>
     </LocaleScope>
+  );
+}
+
+/** Posts the same form as manual sign-in, with demo values filled in (any email/password works). */
+function DemoButton({ role, label }: { role: Role; label: React.ReactNode }) {
+  return (
+    <form action={signIn}>
+      <input type="hidden" name="role" value={role} />
+      <input type="hidden" name="email" value="demo@docket.app" />
+      <input type="hidden" name="password" value="demo" />
+      <button
+        type="submit"
+        className="w-full rounded-lg bg-primary px-3 py-2 text-sm font-semibold text-white hover:bg-primary-dark"
+      >
+        {label}
+      </button>
+    </form>
   );
 }
 
